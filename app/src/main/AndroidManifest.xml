@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.dentalclinicapp">
+
+    <application
+        android:allowBackup="true"
+        android:label="DentalClinicApp"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DentalClinicApp">
+
+        <activity android:name=".MyAppointmentsActivity" android:exported="false"/>
+        <activity android:name=".ContactActivity" android:exported="false"/>
+        <activity android:name=".ServicesActivity" android:exported="false"/>
+
+        <activity android:name=".SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity"/>
+        <activity android:name=".RegisterActivity"/>
+        <activity android:name=".HomeActivity"/>
+        <activity android:name=".AppointmentActivity"/>
+        <activity android:name=".ProfileActivity"/>
+
+    </application>
+
+</manifest>

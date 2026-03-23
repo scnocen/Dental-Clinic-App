@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#F0F9FF">
+
+    <ImageView
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:src="@drawable/tooth_logo"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:text="Dental Clinic"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A"
+        android:layout_marginBottom="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/servicesBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="الخدمات"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:backgroundTint="#38BDF8"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/bookBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="حجز موعد"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:backgroundTint="#38BDF8"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/profileBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="الملف الشخصي"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:backgroundTint="#38BDF8"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/contactBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="تواصل معنا"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:backgroundTint="#38BDF8"/>
+    <Button
+        android:id="@+id/myAppointmentsBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="مواعيدي"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:backgroundTint="#38BDF8"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>
